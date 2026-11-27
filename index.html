@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a1014" />
+  <meta name="description" content="Portfolio de Thomas Ncle — informatique, cybersécurité, systèmes et développement logiciel." />
+  <title>Thomas Ncle — Ingénieur logiciel & cybersécurité</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="topbar">
+    <a class="brand" href="#accueil" aria-label="Accueil — Thomas Ncle"><span class="brand-mark">TN</span><span>THOMAS NCLE<span class="brand-period">.</span></span></a>
+    <nav aria-label="Navigation principale"><a href="#profil">Profil</a><a href="#projets">Projets</a><a href="#contact">Contact</a></nav>
+    <a class="topbar-link" href="https://github.com/Thomas-Ncle" target="_blank" rel="noreferrer">GITHUB <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="contenu">
+    <section class="hero wrap" id="accueil" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> PORTFOLIO <span class="eyebrow-slash">/</span> SOFTWARE · SYSTEMS · SECURITY</p>
+        <h1 id="hero-title">Comprendre les systèmes.<br /><span>Construire avec rigueur.</span></h1>
+        <p class="hero-lead">Je suis Thomas, développeur et étudiant en informatique. J’aime explorer les systèmes, concevoir des applications et apprendre les enjeux de sécurité qui les accompagnent.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projets">Découvrir mes projets <span aria-hidden="true">↓</span></a><a class="button button-quiet" href="#contact">Entrer en contact <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <aside class="hero-panel" aria-label="Profil technique">
+        <div class="panel-top"><span>THOMAS / PROFILE</span><span class="panel-live"><i></i> EN LIGNE</span></div>
+        <div class="panel-body">
+          <p class="code-line"><span class="line-no">01</span><span class="code-key">profile</span> : <span class="code-value">"Informatique"</span></p>
+          <p class="code-line"><span class="line-no">02</span><span class="code-key">interests</span> : [</p>
+          <p class="code-line indent"><span class="line-no">03</span><span class="code-value">"Développement logiciel"</span>,</p>
+          <p class="code-line indent"><span class="line-no">04</span><span class="code-value">"Systèmes &amp; réseaux"</span>,</p>
+          <p class="code-line indent"><span class="line-no">05</span><span class="code-value">"Cybersécurité"</span> ]</p>
+          <p class="code-line"><span class="line-no">06</span><span class="code-key">mindset</span> : <span class="code-value">"comprendre, tester, progresser"</span></p>
+          <div class="panel-divider"></div>
+          <p class="panel-note"><span class="prompt">&gt;</span> Curiosité en production<span class="cursor">_</span></p>
+        </div>
+        <div class="panel-foot"><span>FRANCE</span><span>GITHUB / THOMAS-NCLE</span></div>
+      </aside>
+      <div class="hero-index" aria-hidden="true">01 — 03</div>
+    </section>
+
+    <section class="profile-section section-wrap" id="profil" aria-labelledby="profile-title">
+      <div class="section-heading"><p class="eyebrow">01 / PROFIL</p><h2 id="profile-title">Curieux des idées comme des infrastructures.</h2></div>
+      <div class="profile-grid">
+        <p class="profile-intro">Mon parcours en informatique m’a permis de travailler sur des projets variés : développement d’applications, traitement de données, programmation et systèmes. Je m’intéresse particulièrement à la cybersécurité et aux bonnes pratiques qui rendent les logiciels plus robustes. Chaque projet est l’occasion d’apprendre, de documenter et d’améliorer ma façon de construire.</p>
+        <div class="expertise-list" aria-label="Domaines d'intérêt">
+          <div><span class="expertise-no">01</span><span>Développement logiciel<small>C++ · Java · Python · JavaScript</small></span></div>
+          <div><span class="expertise-no">02</span><span>Systèmes &amp; outillage<small>Linux · Docker · Kubernetes · Shell</small></span></div>
+          <div><span class="expertise-no">03</span><span>Exploration technique<small>Cybersécurité · données · architectures</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section section-wrap" id="projets" aria-labelledby="projects-title">
+      <div class="projects-heading"><div class="section-heading"><p class="eyebrow">02 / DÉPÔTS PUBLICS <span class="live-label"><i></i> LIVE GITHUB</span></p><h2 id="projects-title">Projets &amp; expérimentations.</h2></div><a class="all-repos-link" href="https://github.com/Thomas-Ncle?tab=repositories" target="_blank" rel="noreferrer">Tous mes dépôts <span aria-hidden="true">↗</span></a></div>
+      <div class="repo-toolbar">
+        <label class="search-box"><span aria-hidden="true">⌕</span><span class="sr-only">Rechercher un projet</span><input id="repo-search" type="search" placeholder="Rechercher un projet, une techno…" autocomplete="off" /></label>
+        <label class="filter-label" for="language-filter">LANGAGE</label><select id="language-filter" aria-label="Filtrer par langage"><option value="all">Tous</option></select>
+        <button class="refresh-button" id="refresh-repos" type="button" title="Actualiser les projets" aria-label="Actualiser les projets">↻</button>
+      </div>
+      <p class="repo-status" id="repo-status" role="status" aria-live="polite">Connexion à GitHub…</p>
+      <div class="repo-grid" id="repo-grid" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden><span class="empty-icon">⌕</span><p>Aucun dépôt ne correspond à cette recherche.</p><button class="text-button" id="clear-filters" type="button">Effacer les filtres</button></div>
+      <noscript><p class="noscript-note">Activez JavaScript pour charger automatiquement les dépôts GitHub.</p></noscript>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-card"><div><p class="eyebrow">03 / CONTACT</p><h2 id="contact-title">Toujours partant pour apprendre.</h2><p>Une idée, une collaboration ou simplement envie d’échanger autour du développement et de la sécurité ? Écrivez-moi.</p></div><div class="contact-actions"><a class="button button-primary" href="https://github.com/Thomas-Ncle" target="_blank" rel="noreferrer">Mon GitHub <span aria-hidden="true">↗</span></a></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#accueil"><span class="brand-mark">TN</span><span>THOMAS NCLE</span></a><span>Construit avec curiosité <span class="footer-dot">●</span> © <span id="year"></span></span><a href="https://github.com/Thomas-Ncle" target="_blank" rel="noreferrer">GITHUB ↗</a></footer>
+</body>
+</html>
